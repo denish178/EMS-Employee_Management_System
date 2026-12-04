@@ -30,7 +30,6 @@ flowchart TD
 
     D --> M[Global Exception Middleware]
     D --> N[Password Change Middleware]
-</mermaid>
 ```
 
 ## Main Components
